@@ -41,3 +41,40 @@ img{
   width: 70%;
   height: auto;
 }
+.marca {
+    border: 2px solid blue;
+    border-radius: 20px;
+    padding: 40px;
+    transition: 0.3s;
+}
+
+.marca:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 10px rgba(0,0,0,0.2);
+}
+.marca{
+    border: 2px solid blue;
+    border-radius: 20px;
+    padding: 40px;
+    transition: 0.4s;
+}
+.marca:hover {
+    border-color: blue;
+    box-shadow: 0 0 15px blue;
+}
+.marca{
+    opacity: 0;
+    animation: aparecer 1.8s forwards;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
